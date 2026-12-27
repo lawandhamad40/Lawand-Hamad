@@ -1,0 +1,7 @@
+[build]
+  # Install the locked dependencies first if the build environment hasn't already.
+  command = "{ test -x node_modules/.bin/next || npm ci; } && npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
