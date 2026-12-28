@@ -22,8 +22,8 @@ export default function StorePage() {
               activeTab === 'pos' ? 'bg-white text-blue-600' : 'text-white'
             }`}
           >
-             1
-            1
+             2
+    
       
             
             فرۆشتن
